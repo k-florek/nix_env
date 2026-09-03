@@ -12,10 +12,10 @@ source $NIXENV/zsh-config
 export PATH="$ORIGINAL_PATH"
 
 # Home bin
-export PATH=$HOME/bin:$PATH
+export PATH=$HOME/bin:$HOME/.local/bin:$PATH
 
 # gmount config
-export GMOUNT_CONFIG="$HOME/bin/gmount.json"
+export GMOUNT_CONFIG="$HOME/gmount.json"
 
 ### Autogen Content Below ###
 
