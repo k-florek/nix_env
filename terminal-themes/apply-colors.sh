@@ -1161,7 +1161,7 @@ case "${TERMINAL}" in
     ;;
 
   gnome-terminal* )
-    if [[ -n "$(${DCONF} list /org/gnome/terminal/)" ]]; then
+    if [[ -n "$(${DCONF} list /org/gnome/terminal/legacy/)" ]] || command -v "${GS}" >/dev/null 2>&1; then
       BASE_DIR="/org/gnome/terminal/legacy/profiles:/:"
       PROFILE_LIST_KEY="${BASE_DIR%:}list"
       PROFILE_SLUG="${PROFILE_SLUG}"
